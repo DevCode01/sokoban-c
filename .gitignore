@@ -1,0 +1,4 @@
+sokoban
+*.o
+__pycache__/
+*.pyc
